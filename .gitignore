@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs
+*.log
+
+# Local env files
+.env
+.env.local
+
+# Dependency directories (if you ever add a build step)
+node_modules/
+
+# Build output
+dist/
+build/
